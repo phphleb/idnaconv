@@ -17,8 +17,8 @@
         "optimize-autoloader": true
     },
     "autoload": {
-        "psr-0": {
-            "Phphleb\\Idnaconv\\": "/"
+        "psr-4": {
+            "Phphleb\\Idnaconv\\": ""
         }
     },
     "require": {

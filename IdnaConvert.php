@@ -569,10 +569,10 @@ class IdnaConvert
 
     /**
      * Decode a certain digit
-     * @param int $cp
+     * @param string $cp
      * @return int
      */
-    protected function useDecodeDigit(int $cp): int
+    protected function useDecodeDigit(string $cp): int
     {
         $cp = ord($cp);
         return ($cp - 48 < 10) ? $cp - 22 : (($cp - 65 < 26) ? $cp - 65 : (($cp - 97 < 26) ? $cp - 97 : $this->base));
@@ -987,7 +987,7 @@ class IdnaConvert
         if (self::$mbStringOverload) {
             return mb_strlen($string, '8bit');
         }
-        return strlen((binary)$string);
+        return strlen((string)$string);
     }
 
     /**
